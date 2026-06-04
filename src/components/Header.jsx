@@ -4,7 +4,7 @@ const Header = () => {
     return (
         <div className="top-nav">
             <Link to="/">Home</Link>
-            <Link to="/about">Home</Link>
+            <Link to="/about">Back</Link>
         </div>
     )
 }
